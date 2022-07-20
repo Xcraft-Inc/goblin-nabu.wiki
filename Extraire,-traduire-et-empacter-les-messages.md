@@ -10,7 +10,7 @@ On peut alors produire le fichier de ressource pour chaque application, contenan
 
 ## Configuration de l'application
 
-Voir l'application `nabu-tools` dans le bundle.
+Voir l'application `nabu-tools` dans le bundle goblin.
 
 ## Processus d'utilisation
 
@@ -33,7 +33,7 @@ node . --app=nabu-tools --extract
 - `[AppName].json` fichier à compléter pour le traducteur
 - `dev-[AppName].json` fichier de debug pour contrôler le travail de l'extracteur
 
-### Traduction
+### Traduction 🎏
 
 Effectuez cette étape une fois que le traducteur à compléter le fichier `[AppName].json`. La commande suivante va reprendre le fichier à la racine du bundle.
 
@@ -43,7 +43,7 @@ node . --app=nabu-tools --translate
 
 Si le fichier `[AppName].json` existe, les traductions complétées seront ajoutées sur le serveur de traductions et disponible pour la création des fichiers de cache (pack).
 
-### Packing des ressources
+### Packing des ressources 📦
 
 Vous pouvez alors (re)construire les fichiers `translations.json` dans les dossiers de ressources de chaque application.
 
