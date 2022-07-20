@@ -51,6 +51,6 @@ Vous pouvez alors (re)construire les fichiers `translations.json` dans les dossi
 node . --app=nabu-tools --pack
 ```
 
-## Attention, ne faites pas n'importe quoi
+## Attention ⚠️, ne faites pas n'importe quoi
 
-Il est formellement interdit de directement modifier les fichiers `translations.json` qui sont contenu dans les dossiers de ressource des applications. Le traducteur doit forcément adapter le fichier `[AppName].json` situé à la racine du bundle goblin, ou alors utiliser l'interface graphique Nabu en travaillant avec le serveur nabu-thrall.
+Il est formellement interdit de directement modifier les fichiers `translations.json` qui sont contenus dans les dossiers de ressource des applications. Le traducteur doit forcément adapter le fichier `[AppName].json` situé à la racine du bundle goblin, ou alors utiliser l'interface graphique Nabu en travaillant avec le serveur nabu-thrall.
