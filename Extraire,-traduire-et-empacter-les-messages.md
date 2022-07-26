@@ -22,7 +22,7 @@ On peut répéter ce processus au fil du développement.
 
 Pour effectuer les commandes suivantes, positionnez-vous dans le dossier du bundle goblin avec votre shell 🐚 préféré.
 
-### Extraction 🎞️ (le big bang)
+### Extraction 💥 (le big bang)
 
 Pour créer les fichiers `[appName]` à la racine du bundle :
 
