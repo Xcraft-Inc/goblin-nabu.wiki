@@ -62,3 +62,7 @@ node . --app=nabu-tools --pack
 ## Attention ⚠️, ne faites pas n'importe quoi
 
 Il est formellement interdit de directement modifier les fichiers `translations.json` qui sont contenus dans les dossiers de ressource des applications. Le traducteur doit forcément adapter le fichier `[AppName].json` situé à la racine du bundle goblin, ou alors utiliser l'interface graphique Nabu en travaillant avec le serveur nabu-thrall.
+
+## Problèmes connus
+
+Lorsque les nabu-tools sont utilisés avec plusieurs applications, il faut prêter attention au cas où une traduction existe de part et d'autre. Si le texte source existe dans les `[AppName].json` un problème peut survenir. Lorsque la première application effectue son extraction, elle va patcher le message sur le serveur avec la traduction associée. Lorsque la seconde app va procéder également à son extraction, elle va àgalement patcher ce même message. A tour de rôle, le message sur le serveur nabu-thrall change au fil des extractions. Le seul moyen aujourd'hui d'éviter ce problème, est d'être sûr d'avoir exactement les mêmes traductions dans les fichiers `[AppName].json` de toutes les applications.
