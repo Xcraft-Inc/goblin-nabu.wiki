@@ -16,13 +16,13 @@ Voir l'application `nabu-tools` dans le bundle goblin.
 
 Il est important de faire le processus dans l'ordre suivant :
 
-`extraction` → `traduction` → `packing`
+`extraction` → `traduction` → `extraction` → `packing`
 
 On peut répéter ce processus au fil du développement.
 
 Pour effectuer les commandes suivantes, positionnez-vous dans le dossier du bundle goblin avec votre shell 🐚 préféré.
 
-### Extraction 🎞️
+### Extraction 🎞️ (le big bang)
 
 Pour créer les fichiers `[appName]` à la racine du bundle :
 
@@ -33,15 +33,23 @@ node . --app=nabu-tools --extract
 - `[AppName].json` fichier à compléter pour le traducteur
 - `dev-[AppName].json` fichier de debug pour contrôler le travail de l'extracteur
 
+Transmettez le fichier de traduction au traducteur et attendez son retour.
+
 ### Traduction 🎏
 
-Effectuez cette étape une fois que le traducteur à compléter le fichier `[AppName].json`. La commande suivante va reprendre le fichier à la racine du bundle.
+Effectuez cette étape une fois que le traducteur à compléter le fichier `[AppName].json`. Les commandes suivantes vont reprendre le fichier à la racine du bundle.
+
+```
+node . --app=nabu-tools --extract
+```
+
+Comme vous pouvez le voir ici, on refait une extraction. En effet, il n'est pas instantané pour un traducteur d'effectuer toutes les traductions. Certainement que le code source de votre projet continue d'évoluer en même temps. L'extraction va mettre à jour le fichier que le traducteur a complété. Il est important de vérifier (`git diff`) les changements à ce moment-là. Vous pouvez alors effectuer quelques ajustements au cas où le traducteur aurait fait des erreurs mineures comme avoir gardé les contextes Nabu dans la traduction.
 
 ```
 node . --app=nabu-tools --translate
 ```
 
-Si le fichier `[AppName].json` existe, les traductions complétées seront ajoutées sur le serveur de traductions et disponible pour la création des fichiers de cache (pack).
+Les traductions complétées seront ajoutées sur le serveur de traductions et disponible pour la création des fichiers de cache (pack).
 
 ### Packing des ressources 📦
 
