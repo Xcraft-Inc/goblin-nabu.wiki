@@ -16,7 +16,7 @@ Voir l'application `nabu-tools` dans le bundle goblin.
 
 Il est important de faire le processus dans l'ordre suivant :
 
-`extraction` → `traduction` → `extraction` → `packing`
+`extraction` → (on donne au traducteur) → `extraction` → `traduction` → `packing`
 
 On peut répéter ce processus au fil du développement.
 
