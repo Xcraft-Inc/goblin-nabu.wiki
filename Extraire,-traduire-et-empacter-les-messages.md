@@ -37,7 +37,7 @@ Transmettez le fichier de traduction au traducteur et attendez son retour.
 
 ### Traduction 🎏
 
-Effectuez cette étape une fois que le traducteur à compléter le fichier `[AppName].json`. Les commandes suivantes vont reprendre le fichier à la racine du bundle.
+Effectuez cette étape une fois que le traducteur a complété le fichier `[AppName].json`. Les commandes suivantes vont reprendre le fichier à la racine du bundle.
 
 ```
 node . --app=nabu-tools --extract
