@@ -43,7 +43,11 @@ Effectuez cette étape une fois que le traducteur a complété le fichier `[AppN
 node . --app=nabu-tools --extract
 ```
 
-Comme vous pouvez le voir ici, on refait une extraction. En effet, il n'est pas instantané pour un traducteur d'effectuer toutes les traductions. Certainement que le code source de votre projet continue d'évoluer en même temps. L'extraction va mettre à jour le fichier que le traducteur a complété. Il est important de vérifier (`git diff`) les changements à ce moment-là. Vous pouvez alors effectuer quelques ajustements au cas où le traducteur aurait fait des erreurs mineures comme avoir gardé les contextes Nabu dans la traduction.
+Comme vous pouvez le voir ici, **on refait une extraction**. En effet, il n'est pas instantané pour un traducteur d'effectuer toutes les traductions. Certainement que le code source de votre projet continue d'évoluer en même temps (nouveaux messages à traduire et des messages supprimés). L'extraction va mettre à jour le fichier que le traducteur a complété.
+
+> Le fichier du traducteur peut être qu'un sous-ensemble de toutes les traductions. Le contenu de ce fichier est utilisé pour surcharger les messages qui existent déjà sur le serveur de traductions.
+
+Il est important de vérifier (`git diff`) les changements à ce moment-là. Vous pouvez alors effectuer quelques ajustements au cas où le traducteur aurait fait des erreurs mineures comme avoir gardé les contextes Nabu dans la traduction.
 
 ```
 node . --app=nabu-tools --translate
